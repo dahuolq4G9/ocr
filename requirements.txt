@@ -1,0 +1,87 @@
+# ============================================================
+# OCR 快递单号识别项目 — Python 依赖
+# 跨平台: Windows / Linux / macOS
+# ============================================================
+# 安装方式:
+#   CPU 版: pip install -r requirements.txt
+#   GPU 版: 先安装 paddlepaddle-gpu==3.0.0，再 pip install -r requirements.txt
+# ============================================================
+
+# --- PaddleOCR 生态（核心） ---
+# 注意：paddlepaddle 需根据平台和 CUDA 版本选择，不在此处固定
+#   Windows CPU : pip install paddlepaddle==3.0.0
+#   Windows GPU : pip install paddlepaddle-gpu==3.0.0
+#   Linux   CPU : pip install paddlepaddle==3.0.0
+#   Linux   GPU : pip install paddlepaddle-gpu==3.0.0
+# 安装脚本会自动处理，手动安装请根据上方命令执行
+# paddlepaddle==3.0.0
+paddleocr==3.6.0
+paddlex==3.6.1
+
+# --- 图像处理 ---
+opencv-python-headless==4.13.0.92
+opencv-contrib-python==4.10.0.84
+numpy>=1.24,<3
+pillow>=10.0
+
+# --- 条码识别 ---
+zxing-cpp==3.0.0
+
+# --- Excel 输出 ---
+openpyxl==3.1.5
+pandas>=2.0
+
+# --- 其他依赖（由 paddleocr 等自动拉取，显式声明以固定版本） ---
+aiohttp>=3.8
+anyio>=4.0
+attrs>=23.0
+certifi>=2024.0
+chardet>=5.0
+charset-normalizer>=3.0
+click>=8.0
+colorlog>=6.0
+decorator>=5.0
+et-xmlfile>=1.1
+filelock>=3.0
+fsspec>=2024.0
+future>=0.18
+h11>=0.14
+httpcore>=1.0
+httpx>=0.27
+huggingface-hub>=0.20
+idna>=3.0
+imagesize>=1.0
+markdown-it-py>=3.0
+mdurl>=0.1
+modelscope>=1.0
+multidict>=6.0
+networkx>=3.0
+opt-einsum>=3.0
+packaging>=24.0
+prettytable>=3.0
+propcache>=0.2
+protobuf>=4.0
+psutil>=5.0
+py-cpuinfo>=9.0
+pyclipper>=1.3
+pycryptodome>=3.0
+pydantic>=2.0
+pygments>=2.0
+pypdfium2>=5.0
+python-bidi>=0.5
+python-dateutil>=2.8
+pyyaml>=6.0
+requests>=2.30
+rich>=13.0
+ruamel.yaml>=0.18
+safetensors>=0.4
+shapely>=2.0
+shellingham>=1.5
+six>=1.16
+tqdm>=4.60
+typer>=0.15
+typing-extensions>=4.0
+ujson>=5.0
+urllib3>=2.0
+wcwidth>=0.2
+yarl>=1.9

@@ -1,0 +1,35 @@
+# ── Python ──
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+
+# ── 虚拟环境 (Linux / macOS / Windows) ──
+venv/
+.venv/
+env/
+.env/
+
+# ── 输出目录 ──
+saved/
+
+# ── 图片输入（含敏感数据，勿提交） ──
+images/
+
+# ── IDE / Editor ──
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── Windows ──
+Thumbs.db
+Desktop.ini
+*.tmp
+*.TMP
+
+# ── macOS ──
+.DS_Store
